@@ -6,10 +6,12 @@
             document.getElementById("settings").innerHTML = "Back";
             document.getElementById("settingsOptions").style.display = "";
             document.getElementById("settingsBacker").style.display = "";
+            document.getElementById("settings").title = "Ready to go back?";
         } else {
             document.getElementById("settings").innerHTML = "Settings";
             document.getElementById("settingsOptions").style.display = "none";
             document.getElementById("settingsBacker").style.display = "none";
+            document.getElementById("settings").title = "Want to change something?";
         }
         open = !open;
     }

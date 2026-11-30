@@ -399,4 +399,5 @@ button:hover {
   position: fixed;
   right: 5px;
   bottom: 0px;
+  z-index: 100;
 }
