@@ -214,8 +214,8 @@ bot...
             // eat food if on it
             if (foodVisable != "None") {
                 if (botHead[i][0] == foodPosition[foodVisable][0] && botHead[i][1] == foodPosition[foodVisable][1]) {
-                    let position = [...botPosition[i][0]];
-                    botPosition[i].splice(0, 0, position);
+                    let bodySegment = [botPosition[i][0][0], botPosition[i][0][1]];
+                    botPosition[i].splice(0, 0, bodySegment);
                     foodPosition[foodVisable][0] = Math.floor(Math.random() * totalFieldWidth);
                     foodPosition[foodVisable][1] = Math.floor(Math.random() * totalFieldHeight);
                 }
