@@ -197,13 +197,11 @@ bot...
             botDurection[i] = botChangeDurection(botDurection[i], changeDurection, botHead[i]);
 
             // eat food if on it
-            if (foodVisable != "None") {
-                if (botHead[i][0] == foodPosition[foodVisable][0] && botHead[i][1] == foodPosition[foodVisable][1]) {
+            if (foodVisable != "None" && botHead[i][0] == foodPosition[foodVisable][0] && botHead[i][1] == foodPosition[foodVisable][1]) {
                     //let bodySegment = [botPosition[i][0][0], botPosition[i][0][1]];
                     //botPosition[i].splice(0, 0, bodySegment);
                     foodPosition[foodVisable][0] = Math.floor(Math.random() * totalFieldWidth);
                     foodPosition[foodVisable][1] = Math.floor(Math.random() * totalFieldHeight);
-                }
             } else {
                 botPosition[i].splice(0, 1);
             }
