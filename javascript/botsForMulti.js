@@ -40,7 +40,7 @@ bot...
 
                 botPosition[i] = [];
                 // position body
-                for (let j = 0; j < 3; j++) {
+                for (let j = 3; j > 0; j--) {
                     botPosition[i][j] = [];
 
                     botPosition[i][j][0] = botHead[i][0] - 1 - j;
@@ -56,7 +56,7 @@ bot...
         for (let i = 0; i < botNumber; i++) {
             if (botDied[i] == true) {
                 resetBots(i);
-                return;
+                continue;
             }
 
             // move bot straight(S), right(R), left(L)
