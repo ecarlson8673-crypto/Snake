@@ -89,9 +89,6 @@
         } else if (time == 150) {
             time = 100;
             document.getElementById("speedName").innerHTML = "200%";
-        } else if (time == 100) {
-            time = 350;
-            document.getElementById("speedName").innerHTML = "50%";
         } else if (time == 350) {
             time = 250;
             document.getElementById("speedName").innerHTML = "100%";
@@ -101,9 +98,6 @@
         if (time == 250) {
             time = 350;
             document.getElementById("speedName").innerHTML = "50%";
-        } else if (time == 350) {
-            time = 100;
-            document.getElementById("speedName").innerHTML = "200%";
         } else if (time == 100) {
             time = 150;
             document.getElementById("speedName").innerHTML = "150%";
