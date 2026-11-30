@@ -48,8 +48,6 @@ function playMulti() {
         actualPortX = viewPortX + Math.floor(multiFieldWidth / 2);
         actualPortY = viewPortY + Math.floor(multiFieldHeight / 2);
 
-        document.getElementById("ex").innerHTML = actualPortX + " " + actualPortY;
-
         // show food
         showFood();
 
