@@ -40,7 +40,7 @@ bot...
 
                 botPosition[i] = [];
                 // position body
-                for (let j = 3; j > 0; j--) {
+                for (let j = 0; j < 3; j++) {
                     botPosition[i][j] = [];
 
                     botPosition[i][j][0] = botHead[i][0] - 1 - j;
