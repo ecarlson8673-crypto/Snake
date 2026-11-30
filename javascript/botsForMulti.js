@@ -34,8 +34,8 @@ bot...
                 botDurection[i] = "R";
 
                 // position head
-                let x = Math.floor(Math.random() * (totalFieldWidth - 3)) + 3;
-                let y = Math.floor(Math.random() * (totalFieldHeight - 3)) + 3;
+                let x = Math.floor(Math.random() * (totalFieldWidth - 3)) + 2;
+                let y = Math.floor(Math.random() * (totalFieldHeight - 3)) + 2;
                 botHead[i] = [x, y];
 
                 botPosition[i] = [];
@@ -222,8 +222,10 @@ bot...
             // die if run into self
             botDied[i] = checkDie(botPosition, botHead, i, actualBodyPosition, [actualPortX, actualPortY]);
 
-            // show head if on screen
-            showBot(botHead[i], botPosition[i], botColor[i], actualPortX, actualPortY);
+            // show head if on screen and not died
+            if (botDied[i] == false) {
+                showBot(botHead[i], botPosition[i], botColor[i], actualPortX, actualPortY);
+            }
         }
     }
 
@@ -272,6 +274,10 @@ bot...
             }
         }
         if (playerHead[0] == headPosition[currentBot][0] && playerHead[1] == headPosition[currentBot][1]) {
+            return true;
+        }
+        // check if bot went off field
+        if (headPosition[currentBot][0] > multiFieldWidth - 1 || headPosition[currentBot][0] < 0 || headPosition[currentBot][1] > multiFieldHeight - 1 || headPosition[currentBot][1] < 0) {
             return true;
         }
         return false;
