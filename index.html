@@ -11,12 +11,12 @@
         </div>
         <!-- messages like, 'You lost' -->
         <div id="message"></div>
-        <button id="again" onclick="again()" title="Snake Games are all you'll find here.">Play again</button>
+        <button id="again" onclick="again()">Play again</button>
         <!-- the title to be displayed at the beginning and removed once started -->
         <div id="titles">
             <div id="titleBack"></div>
             <div id="spacer"></div>
-            <div id="snakeTitle"><pre>
+            <div id="snakeTitle" title="Snake Games are all you'll find here"><pre>
   _______  ___   _     __    _  __ _____      ____    _____   __  ___ _____  _____
  /  ____/ |   \ | |   /  \  | |/ / ||        | |  '  / __  | /  \/  | ||    / ___/
  \____ \  | |\ \| |  / __ | | \ \  ||==      | | __ | |__| | | |\/| | ||==  \___ \
@@ -24,7 +24,7 @@
             </pre></div>
         </div>
         <div>
-            <button id="originalTitle" onclick="initializeOriginal()" title="Click to play."><pre>
+            <button id="originalTitle" onclick="initializeOriginal()" title="Click to play"><pre>
    ___    ____  _____  ____   _____  __  __ ___    __    
   /   \  ||__/   ||   ||   '   ||   ||\\ || ||\\   ||    
  (  [] ) ||\\    ||   ||  __   ||   || \\|| ||=\\  ||    
@@ -32,7 +32,7 @@
             </pre></button>
         </div>
         <div>
-            <button id="multiTitle" onclick="initializeMulti()" title="Click to play."><pre>
+            <button id="multiTitle" onclick="initializeMulti()" title="Click to play"><pre>
  ___  ___ __   __ __   ______  _____ 
  ||\\//|| ||   || ||     ||     ||   
  || \/ || ||   || ||     ||     ||   
@@ -40,7 +40,7 @@
             </pre></button>
         </div>
         <div>
-            <button id="3DTitle" onclick="initialize3D()" title="Click to play."><pre>
+            <button id="3DTitle" onclick="initialize3D()" title="Click to play"><pre>
  .==\\  ____   
  ' _//  || \\  
  .  \\  ||  || 
@@ -48,7 +48,7 @@
             </pre></button>
         </div>
         <div>
-            <button id="portalTitle" onclick="initializePortal()" title="Click to play."><pre>
+            <button id="portalTitle" onclick="initializePortal()" title="Click to play"><pre>
  _____   __   _____ _____  _   __    
  ||__/  /  \  || //  ||   //\  ||    
  ||    ( [] ) ||\\   ||  ||==| ||    
