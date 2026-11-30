@@ -277,7 +277,7 @@ bot...
             return true;
         }
         // check if bot went off field
-        if (headPosition[currentBot][0] > multiFieldWidth - 1 || headPosition[currentBot][0] < 0 || headPosition[currentBot][1] > multiFieldHeight - 1 || headPosition[currentBot][1] < 0) {
+        if (headPosition[currentBot][0] > totalFieldWidth - 1 || headPosition[currentBot][0] < 0 || headPosition[currentBot][1] > totalFieldHeight - 1 || headPosition[currentBot][1] < 0) {
             return true;
         }
         return false;
